@@ -35,7 +35,7 @@ const renderSiteChrome = () => {
                 <ul class="dropdown-menu site-dropdown">
                   <li><a class="dropdown-item" href="index.html#committee">Organising Committee</a></li>
                   <li><a class="dropdown-item" href="advisory-committee.html" data-nav-link>Advisory Committee</a></li>
-                  <!-- <li><a class="dropdown-item" href="sponsorships.html" data-nav-link>Sponsors</a></li> -->
+                  <li><a class="dropdown-item" href="sponsors.html" data-nav-link>Sponsors</a></li>
                 </ul>
               </li>
               <li class="nav-item"><a class="nav-link" href="accommodation.html" data-nav-link>Accommodation</a></li>
