@@ -67,6 +67,7 @@ const renderSiteChrome = () => {
                   <p class="mb-0 small">
                     <a href="index.html">Home</a> |
                     <a href="privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> |
+                    <a href="disclaimer.html" target="_blank" rel="noopener noreferrer">Disclaimer</a> |
                     <a href="mailto:wcnh2027@gmail.com">Contact Us</a>
                   </p>
                 </div>
